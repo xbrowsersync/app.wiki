@@ -1,0 +1,3 @@
+- [Wiki home](https://github.com/xbrowsersync/app/wiki)
+- [Roadmap](https://github.com/xbrowsersync/app/wiki/Roadmap)
+- [Known issues](https://github.com/xbrowsersync/app/wiki/Known-issues)
