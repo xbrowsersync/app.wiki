@@ -4,7 +4,7 @@ For distinction, issues that are caused by xBrowserSync code are logged in the [
 
 ## Firefox
 
-- Selecting multiple bookmarks and deleting, moving or copying and pasting can cause sync issues (such as missing or duplicate bookmarks, bookmarks in the wrong order, etc)
+- ~~Selecting multiple bookmarks and deleting, moving or copying and pasting can cause sync issues (such as missing or duplicate bookmarks, bookmarks in the wrong order, etc)~~ Update: as of v1.5.2 these issues have been mitigated, even though the bugs have still not been fixed by Mozilla...
   - [bugzilla.mozilla.org/show_bug.cgi?id=1556427](https://bugzilla.mozilla.org/show_bug.cgi?id=1556427)
   - [bugzilla.mozilla.org/show_bug.cgi?id=1561874](https://bugzilla.mozilla.org/show_bug.cgi?id=1561874)
 - xBrowserSync requires permission "[Access your data for all websites](https://support.mozilla.org/en-US/kb/permission-request-messages-firefox-extensions?as=u&utm_source=inproduct#w_access-your-data-for-all-websites)", this should be optional as per Chrome
@@ -13,3 +13,7 @@ For distinction, issues that are caused by xBrowserSync code are logged in the [
   - [bugzilla.mozilla.org/show_bug.cgi?id=1533061](https://bugzilla.mozilla.org/show_bug.cgi?id=1533061)
 - xBrowserSync does not currently support syncing native bookmark tags
   - [bugzilla.mozilla.org/show_bug.cgi?id=1225916](https://bugzilla.mozilla.org/show_bug.cgi?id=1225916)
+
+## All desktop platforms
+
+- Using native bookmarks manager, selecting multiple bookmarks and moving them to a sibling folder with a higher index causes a sync error and refreshes local data.
