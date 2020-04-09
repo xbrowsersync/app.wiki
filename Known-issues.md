@@ -17,3 +17,4 @@ For distinction, issues that are caused by xBrowserSync code are logged in the [
 ## All desktop platforms
 
 - Using native bookmarks manager, selecting multiple bookmarks and moving them to a sibling folder with a higher index causes a sync error and refreshes local data.
+  - https://github.com/xbrowsersync/app/issues/158
