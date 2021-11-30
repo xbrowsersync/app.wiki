@@ -7,19 +7,19 @@ Beta release list release packages for each platform:
 - `xbrowsersync_X.X.X-beta.X_android.apk`: Signed Android app package (install this when testing a beta release)
 - `xbrowsersync_X.X.X-beta.X_android_unsigned.apk`: Unsigned Android app package
 - `xbrowsersync_X.X.X-beta.X_chromium.zip`: Chromium web extension package
-- `xbrowsersync_X.X.X-beta.X_firefox.zip`: Firefox Add-on package
+- `xbrowsersync_X.X.X-beta.X_firefox.xpi`: Firefox Add-on package
 
 Installing a beta release is not the same process as with the current "live" release and differs for each platform:
 
 ## Chromium (Chrome/Brave/Edge)
 
-Download the Chromium web extension package, then browse to the Extensions page (`chrome://extensions` will take you there for any chromium browser) and enable the "Developer mode" toggle switch. Then simply drag the web extension package onto the Extensions page to install it.
+Download the Chromium zip file, then browse to the Extensions page (`chrome://extensions` will take you there for any chromium browser) and enable the "Developer mode" toggle switch. Then simply drag the Chromium zip file onto the Extensions page to install it.
 
 ## Firefox
 
-Download the Firefox Add-on package. This package is not signed so can only be loaded as a "temporary" Add-on, this means that the Add-on will be removed when you close Firefox so you'll need to repeat the installation process the next time your start Firefox. Browse to `about:debugging` and select "This Firefox" in the left-hand menu. Click the "Load temporary Add-on..." button and select the downloaded Firefox Add-on package (see [here](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension#installing) for a video).
+Download the Firefox xpi file. This package is not signed and so can only be loaded as a "temporary" Add-on, this means that the Add-on will be removed when you close Firefox so you'll need to repeat the installation process the next time your start Firefox. Browse to `about:debugging` and select "This Firefox" in the left-hand menu. Click the "Load temporary Add-on..." button and select the Firefox xpi file (see [here](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension#installing) for a video).
 
 
 ## Android
 
-Download the signed Android app package to your Android device and then open the file to install it.
+Download the Android apk file to your Android device and then open the file to install it.
