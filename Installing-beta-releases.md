@@ -4,7 +4,7 @@ Beta releases are builds for an upcoming release that are not 100% finished, but
 
 Beta release list release packages for each platform:
 
-- `xbrowsersync_X.X.X-beta.X_android.apk`: Signed Android app package (install this when testing a beta release)
+- `xbrowsersync_X.X.X-beta.X_android.apk`: Android app package
 - `xbrowsersync_X.X.X-beta.X_chromium.zip`: Chromium web extension package
 - `xbrowsersync_X.X.X-beta.X_firefox.xpi`: Firefox Add-on package
 
