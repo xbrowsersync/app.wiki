@@ -16,5 +16,6 @@ For distinction, issues that are caused by xBrowserSync code are logged in the [
 
 ## All desktop platforms
 
+- xBrowserSync is disabled for Incognito/Private/InPrivate mode as it is not supported (this includes "Never remember history" mode in Firefox). This is because certain required Web Extension API functions (such as [`runtime.onStartup`](https://developer.chrome.com/docs/extensions/reference/runtime/#event-onStartup)) do not work in private browsing modes.
 - Using native bookmarks manager, selecting multiple bookmarks and moving them to a sibling folder with a higher index causes a sync error and refreshes local data.
   - https://github.com/xbrowsersync/app/issues/158
